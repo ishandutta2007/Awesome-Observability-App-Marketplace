@@ -1,4 +1,14 @@
-# Awesome-Observability-App-Marketplace
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Observability App Marketplace Banner" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🔭 Awesome-Observability-App-Marketplace
 
 ## Top Observability App Marketplace Ecosystem
 
@@ -28,111 +38,127 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🧩 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+## 📊 Sector Overview & Market Dynamics
 
-- [How to Contribute](#how-to-contribute)
+The global observability and application performance monitoring (APM) ecosystem is a **$25B+ market** growing at ~12–15% annually, with app marketplaces and integration catalogs serving as the primary distribution layer for third-party data sources, dashboards, and AI-driven workflows. The sector is **moderately fragmented**: hyperscalers and enterprise suites (AWS Marketplace, Salesforce AppExchange, ServiceNow Store) dominate broad enterprise procurement, while specialized observability platforms (Datadog, Dynatrace, Grafana, New Relic, Splunk) compete on ecosystem depth and open-standard (OpenTelemetry) compatibility rather than a single winner-take-all monopoly.
 
-- [Disclaimer](#disclaimer)
+## ☁️ SaaS/Hosted Platforms
 
+| Platform | Company Size (Revenue / Valuation) | Starting Price | Free Tier / Trial Limits | Description |
+| ## 📈 Star History
 
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
 
-## SaaS/Hosted Platforms
+## 💖 Support
 
+Thank you for exploring **Awesome Observability App Marketplace**! 🙏 If you find this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new marketplaces or open-source tools
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
+--- | ## 📈 Star History
 
-- **[Grafana Marketplace](https://grafana.com/plugins)**  
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
 
-  **GA October 2026**—extends the existing plugin catalog with a commercial path for partners to sell and distribute plugins . **Catalog**: **300+ plugins** built by Grafana Labs, partners, and the community . **Marketplace**: **30+ partner-backed plugins** for high-demand data sources and apps—network and security (Cisco Meraki, Rubrik, Zscaler, Akamai), storage and virtualization (NetApp ONTAP, Dell PowerScale, VMware vSphere, Proxmox VE), productivity (SharePoint, Citrix Cloud, Tableau, Zoom), cost and compute (Kubecost, Nutanix), industrial (Helin Connect Data Hub) . **Guarantees**: every listing reviewed by Grafana Labs; plugins must be cryptographically signed and must encrypt sensitive data; partners contractually obligated to remediate critical vulnerabilities within **7 days** and high-severity within **30 days** . **Trial**: **14-day free trial** for any Grafana Cloud user . **Community plugins remain free**—the Marketplace adds a path for developers who want to sell, not a replacement . **Support**: comes directly from the partner; Grafana Labs handles billing . **Best for**: teams wanting to extend Grafana with free or commercial data sources and apps backed by ongoing support.
+## 💖 Support
 
+Thank you for exploring **Awesome Observability App Marketplace**! 🙏 If you find this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new marketplaces or open-source tools
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
+--- | ## 📈 Star History
 
-- **[Dynatrace Hub](https://www.dynatrace.com/hub/)**  
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
 
-  **Single entry point for discovering and activating monitoring across your stack** . **700+ ready-made apps and integrations** (and **900+ advanced integrations** per Dynatrace's open ecosystem page). **Discover**: explore technologies supported by OneAgent plus open standards like OpenTelemetry, FluentD, and Prometheus. **Learn**: detail pages with documentation links, similar technologies, customer stories, and "Try in Playground" for many apps. **Activate**: one-click install or setup from your Dynatrace environment; guided onboarding journeys for Kubernetes and log ingestion. **Governance**: IAM user policies restrict installation by default—users without permissions can "Request install" with business justification. **Workflows Connectors**: install from Dynatrace Hub to use actions in workflow tasks—AWS, GitHub, GitLab, Jenkins, Jira, Kubernetes, Microsoft 365, Azure, Entra ID, Teams, PagerDuty, Ansible, ServiceNow, Slack, Snowflake . **Best for**: Dynatrace customers wanting a single entry point to discover, learn, and activate monitoring across their stack.
+## 💖 Support
 
+Thank you for exploring **Awesome Observability App Marketplace**! 🙏 If you find this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new marketplaces or open-source tools
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
+--- | ## 📈 Star History
 
-- **[Datadog Marketplace](https://www.datadoghq.com/)**  
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
 
-  **700+ pre-built integrations**—the largest published catalog among observability platforms, particularly across cloud services and developer tooling. **Marketplace model**: third-party integrations built and maintained by partners (e.g., LogicInsight and RapDev for Nutanix AHV monitoring) . **Strength**: breadth and speed of new feature releases; accessible for developer self-service. **Pricing caveat**: each module independently priced—cost can scale aggressively with high-cardinality data. **Best for**: cloud-native engineering teams wanting the broadest integration coverage with OpenTelemetry support.
+## 💖 Support
 
+Thank you for exploring **Awesome Observability App Marketplace**! 🙏 If you find this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new marketplaces or open-source tools
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
+--- | ## 📈 Star History
 
-- **[New Relic Instant Observability](https://newrelic.com/instant-observability)**  
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
 
-  **799 quickstarts**—packaged sets of instructions and building blocks (dashboards and alerts) for specific technologies . **Catalog is open source**: edit an existing quickstart or contribute a new one on GitHub . **Guided install**: discovers applications, infrastructure, and log sources running in your environment, recommends what to instrument, and automates setup . **Content varies**: some quickstarts include dashboards and alerts, others only one—NGINX quickstart includes one dashboard and no alerts . **Pitfall warning**: verify ingestion with NRQL before assuming alerts are configured; prebuilt dashboards are a starting point, not finished . **Best for**: New Relic customers wanting same-day instrumentation with prebuilt dashboards and alerts.
+## 💖 Support
 
+Thank you for exploring **Awesome Observability App Marketplace**! 🙏 If you find this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new marketplaces or open-source tools
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
+--- |
+| **[AWS Marketplace](https://aws.amazon.com/marketplace)** | ~$128.73B annual revenue (AWS FY2025) | $0/mo listing fee; 3% seller fee on public SaaS/DaaS (20% on AMI/containers; 1.5%–3% on private offers; 0% on free/OSS) | 0% fee for free/OSS listings; ISV-configured free trials (typically 30 days) on software licenses; AWS Free Tier includes 1M Lambda requests/mo & 12-month EC2 `t2.micro`/`t3.micro` | Cloud marketplace with observability & infrastructure software listings. ~3% take rate falling to 0.5% on professional services. Trial terms vary (e.g., Datadog 14 days, CrowdStrike 15 days, Confluent 30 days). |
+| **[Salesforce AppExchange](https://appexchange.salesforce.com/)** | ~$41.53B annual revenue (FY2026) | $25/user/mo (Starter Suite); $100/user/mo (Pro Suite); $999/attempt AppExchange security review fee for paid apps | Free Suite ($0, up to 2 users, basic CRM); 30-day free trial (no credit card); permanent Developer Edition with storage/resource caps | Mandatory security review for every managed package (6–9 weeks, ~50% first-time fail rate, DAST required). New integrations must use External Client Apps (ECAs). |
+| **[ServiceNow Store](https://store.servicenow.com/)** | ~$13.28B annual revenue (FY2025; ~$15.43B TTM Q3 2026) | ~$70–$200+/fulfiller user/mo (enterprise contracts typically start ~$100,000+/yr) | No commercial free trial; free Personal Developer Instance (PDI) with full admin access (non-business use only, hibernates after ~10 days of inactivity) | Certified standalone & in-product apps. Accept standard terms once for instant install of free/in-contract apps. Partners must submit NowScan output. |
+| **[Atlassian Marketplace](https://marketplace.atlassian.com/)** | ~$6.57B annual revenue (FY2026) | ~$9.70/user/mo (Jira Standard); ~$19.60/user/mo (Jira Premium) | Free forever plan: up to 10 users, 2 GB storage, 150 automation steps/mo; 30-day free trials for marketplace apps | 8,000+ apps built by 137 tiered partners (~19% CAGR). Multi-app compatibility across Jira & Confluence. Annual CREST-accredited pen testing required for cloud apps. |
+| **[Splunkbase](https://splunkbase.splunk.com/)** | ~$4.22B standalone revenue (FY2024; acquired by Cisco for $28B) | ~$1,800–$2,200+/yr (1 GB/day ingest tier) | 14-day Splunk Cloud free trial (up to 5 GB/day, no credit card); 60-day Splunk Enterprise trial (defaults to Splunk Free at 500 MB/day) | 2,000+ apps, add-ons, and tools (including Splunk MCP Server & AI Toolkit). Support varies by listing. |
+| **[Datadog Marketplace](https://www.datadoghq.com/)** | ~$3.43B annual revenue (FY2025; ~$4.52B FY2026 guidance) | $15/host/mo billed annually ($18/host/mo monthly) for Infrastructure Pro; APM from $36/host/mo | Free forever tier: up to 5 hosts max, 1-day metric retention (excludes APM, Logs, Containers, and Security) | 700+ pre-built integrations with OpenTelemetry support. Third-party partner modules independently priced. |
+| **[Cloudflare Apps](https://www.cloudflare.com/apps/)** | ~$2.17B annual revenue (FY2025; ~$2.99B FY2026 guidance) | $20/mo billed annually ($25/mo monthly) for Pro plan; $5/mo base for Workers Paid | Free forever tier: unmetered DDoS/DNS/CDN, 3 Page Rules, 5 custom WAF rules; Workers Free: 100,000 requests/day & 10 ms CPU/request | Extensions for Cloudflare's edge platform, including Cloudflare AI Security for Apps integration with Wiz Security Graph. |
+| **[Dynatrace Hub](https://www.dynatrace.com/hub/)** | ~$2.02B annual revenue (FY2026) | $7/mo per host (Foundation & Discovery); $29/mo per host (Infrastructure); $58/mo per 8 GiB host (Full-Stack) | No permanent free tier; 15-day or 30-day free trial with full platform & OneAgent access | 700+ ready-made apps & integrations (900+ advanced) with one-click install, IAM governance, and Workflows Connectors. |
+| **[New Relic Instant Observability](https://newrelic.com/instant-observability)** | ~$970M annual revenue run-rate ($6.5B buyout valuation) | $0.40/GB data ingest above 100 GB; $49/user/mo (Core); $10–$99/user/mo (Full Platform Standard, $349/user/mo Pro) | Free forever tier: 100 GB/mo data ingest, 1 Full Platform user, unlimited Basic users, 8-day retention, 500 synthetic checks/mo | 799 open-source quickstarts (dashboards & alerts) with guided install. |
+| **[Grafana Marketplace](https://grafana.com/plugins)** | ~$600M ARR (mid-2026; $9B valuation) | $19/mo platform fee (Pro) + usage ($6.50 per 1,000 extra metric series, $8/mo per extra user) | Free forever tier: 10k active metric series, 50 GB logs, 50 GB traces, 50 GB profiles, 14-day retention, 3 active users | 300+ plugins (30+ commercial partner-backed plugins). 14-day free trial on paid plugins; 7-day critical / 30-day high-severity vulnerability SLA. |
 
-- **[Splunkbase](https://splunkbase.splunk.com/)**  
 
-  **2,000+ apps, add-ons, and tools** from Splunk, partners, and the community. **App vs. add-on**: apps analyze and display knowledge around a data source (dashboards, searches, auth management); add-ons provide data gathering, normalization, and enrichment (inputs, parsing, lookups). **Examples**: Splunk App for Microsoft Exchange, Splunk App for AWS, Splunk DB Connect, Splunk Add-on for Checkpoint OPSEC LEA, Splunk Add-on for Box. **Support**: Splunk does **not** support all apps—support options vary by listing. **Splunk Add-on for AWS** has crossed **one million downloads**. **AI-era**: newer listings include Splunk MCP Server and Splunk AI Toolkit. **SOCRadar apps**: five apps on Splunkbase including Incidents MSSP (multi-company incidents with per-company dashboards and status sync) and Vulnerability (ASM and mobile app findings with alarm closure from Splunk) . **Best for**: Splunk customers wanting pre-built integrations, dashboards, and AI-ready tools—accepting varying support levels.
 
+## 🧩 Open-Source GitHub Projects
 
+- **[Netdata](https://github.com/netdata/netdata)** [![GitHub stars](https://img.shields.io/github/stars/netdata/netdata?style=social&color=white)](https://github.com/netdata/netdata/stargazers)  
+  **Real-time infrastructure & application monitoring** with 800+ zero-configuration collectors and integrations. **Best for**: high-resolution, per-second telemetry with minimal setup.
 
-- **[Atlassian Marketplace](https://marketplace.atlassian.com/)**  
+- **[Grafana](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+  **Open-source visualization platform** with a plugin catalog—300+ data sources, panels, and apps built by Grafana Labs, partners, and the community. **Best for**: teams wanting to extend Grafana with free data sources, panels, or apps—with a commercial path available if needed.
 
-  **8,000+ apps** built by **137 tiered marketplace partners** (Platinum 23, Gold 40, Silver 74). **Marketplace revenue**: **~19% CAGR since 2021**, averaging roughly **6% of total Atlassian revenue**. **Multi-app compatibility GA (April 2026)**: a single app can be used across **both Jira and Confluence**—install once, use everywhere . **Listing attributes**: **Requires** (primary app the plugin installs into) and **Works With** (additional apps for cross-app functionality) . **Connection**: admins configure a connection to the Works With app from the Connected apps tab in Atlassian Administration—not connected by default . **Pricing**: seat pricing tied to the required installation context; connecting to other Atlassian apps comes at **no additional cost** . **20+ multi-compatible apps live** with more added daily; 30-day free trials . **Security**: Atlassian requires **CREST-accredited penetration testing annually by October** for cloud apps. **Best for**: teams wanting extensions that bridge Jira and Confluence with a mature commercial ecosystem.
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+  **CNCF-graduated metrics collection and alerting toolkit** with a massive ecosystem of exporters. **Best for**: cloud-native metrics collection and alerting.
 
+- **[SigNoz](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+  **Open-source, OpenTelemetry-native APM & observability platform** unifying logs, metrics, and traces on ClickHouse. **Best for**: teams seeking a self-hosted alternative to Datadog/New Relic.
 
+- **[Jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers)  
+  **CNCF-graduated distributed tracing platform** for monitoring and troubleshooting microservices-based distributed systems. **Best for**: end-to-end distributed tracing.
 
-- **[ServiceNow Store](https://store.servicenow.com/)**  
+- **[VictoriaMetrics](https://github.com/VictoriaMetrics/VictoriaMetrics)** [![GitHub stars](https://img.shields.io/github/stars/VictoriaMetrics/VictoriaMetrics?style=social&color=white)](https://github.com/VictoriaMetrics/VictoriaMetrics/stargazers)  
+  **High-performance, cost-effective time-series database & monitoring solution** compatible with Prometheus, InfluxDB, and OpenTelemetry. **Best for**: high-cardinality metrics at scale.
 
-  **Certified apps** to enhance the ServiceNow platform. **App types**: **Standalone apps** (purchased and installed independently—third-party and many ServiceNow apps) and **In-product apps** (included as part of a product bundle). **Tags**: **Free** (green, usable in production and non-production), **Paid** (blue, requires contract for production; trials sometimes available on non-production), **Product** (yellow, product suite page), **In Product** (black, single app page). **Terms and conditions**: as of December 2025, accept standard terms once—then instantly install all free apps and in-contract paid apps; custom terms still require visiting the Store page. **Production vs. non-production**: all free apps installable; paid apps only if included in contract (red **Not Licensed** tag otherwise). **Security**: ServiceNow requires partners to submit **NowScan automated scan output**; external penetration test evidence accelerates approval for sensitive enterprise data. **Naitiv insurance apps**: Naitiv Insurance Core and Personal Lines Customer Onboarding are store-certified applications that install directly on existing Financial Service Operations instances . **Best for**: ServiceNow customers wanting certified extensions with clear licensing and installation governance.
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+  **CNCF-graduated lightweight log processor and forwarder** with ~100 plugins for routing telemetry across observability backends. **Best for**: log collection and forwarding in resource-constrained environments.
 
-
-
-- **[Salesforce AppExchange](https://appexchange.salesforce.com/)**  
-
-  **Mandatory security review** for every managed package—**6–9 weeks**, **$999 per attempt** for paid apps, roughly **half of first-time submissions fail**. **DAST required**: since Salesforce retired Chimera in June 2025, partners must run their own DAST scan using **OWASP ZAP, Burp Suite, or Qualys** and submit the report. **Periodic re-reviews**: triggered by new vulnerability patterns or significant updates introducing new objects, callouts, or data access patterns. **Connected Apps (CAs) and External Client Apps (ECAs)**: new integrations must use ECAs instead of Connected Apps; CAs and ECAs should be packaged for distribution . **Security practices**: apps must not rely on device flow, implicit grant flow, or username/password flow (retiring Winter '27); apply least privilege when using scopes; avoid mixed-use callback URLs . **Best for**: ISVs distributing B2B SaaS on Salesforce—accepting the security review gate and per-attempt fees.
-
-
-
-- **[AWS Marketplace](https://aws.amazon.com/marketplace)**  
-
-  Cloud marketplace with observability and infrastructure software listings. **Take rate**: roughly **3% falling to 0.5%** on professional-services listings. **Trial terms vary**: Datadog and Databricks offer 14-day trials; CrowdStrike 15 days; Alteryx and Confluent 30 days . **Open-source status varies**: check the licence entry for the specific tool—a free plan does not mean its code is public . **Grafana Cloud Application Observability** listed with a free plan, scored 7.3/10 . **Best for**: AWS customers wanting software billed through their AWS account.
-
-
-
-- **[Cloudflare Apps](https://www.cloudflare.com/apps/)**  
-
-  Extensions for Cloudflare's edge platform. **Best for**: Cloudflare customers wanting edge integrations. **Cloudflare Wiz partnership**: integration of Cloudflare's AI Security for Apps into Wiz Security Graph—no custom workflows or additional agents to deploy .
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Grafana (open source plugin catalog)](https://github.com/grafana/grafana)**  
-
-  **Open-source visualization platform** with a plugin catalog—data sources, panels, and apps . **300+ plugins** built by Grafana Labs, partners, and the community—**community and open-source plugins remain a core part** of the ecosystem . **Plugin catalog** allows browsing and managing plugins from within Grafana; admins can install/uninstall/update depending on role. **Marketplace addition**: commercial plugins now available alongside free ones—developers who prefer to publish at no cost are unaffected . **Best for**: teams wanting to extend Grafana with free data sources, panels, or apps—with a commercial path available if needed.
-
-
-
-- **[New Relic Instant Observability (open source catalog)](https://github.com/newrelic/instant-observability)**  
-
-  **Open-source catalog of quickstarts**—edit an existing quickstart or contribute a new one on GitHub . **799 quickstarts** covering AWS, Azure, GCP, Kubernetes, infrastructure, logging, security, and Prometheus . **Guided install** discovers what's running and automates setup . **Best for**: teams wanting to contribute or customize New Relic quickstarts without waiting for vendor updates.
-
-
-
-- **[OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)**  
-
-  **100+ open-source receivers** for collecting telemetry from databases, cloud services, and infrastructure—the raw material that many marketplace integrations wrap. **Databases**: Oracle DB (alpha), Microsoft SQL Server (beta), PostgreSQL (beta), MongoDB (beta), Redis (beta), Memcached (beta), CouchDB (beta), Elasticsearch (beta). **Cloud**: AWS (Container Insights, ECS, Kinesis, Lambda, S3), Azure (Event Hub, Monitor, Blob), Google (Pub/Sub, Cloud Spanner). **Infrastructure**: Apache Web Server, HAProxy, Kafka, RabbitMQ, NTP, SSH Check, Windows Performance Counters. **Maintenance caveat**: components marked ⚠️ are **unmaintained**—no active codeowners; may not receive updates or bug fixes. **Best for**: teams building custom observability pipelines wanting open-source receivers with no vendor lock-in.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Fluent Bit / Fluentd** — Open-source log processors and forwarders with plugin ecosystems; Fluent Bit is CNCF-graduated with ~100 plugins. **Best for**: log collection and forwarding as part of an observability pipeline.
-
-- **Prometheus** — CNCF-graduated metrics collection and alerting toolkit; pairs with OpenTelemetry Collector and Grafana for metrics pipelines. **Best for**: metrics collection as part of an observability stack.
+- **[OpenTelemetry Collector Contrib](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
+  **100+ open-source receivers, processors, and exporters** for collecting telemetry from databases, cloud services, and infrastructure. **Maintenance caveat**: components marked ⚠️ are **unmaintained**. **Best for**: building custom observability pipelines with no vendor lock-in.
 
 
 
@@ -140,7 +166,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -158,7 +184,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -177,6 +203,19 @@ Star the repo if you find it useful!
 - **OpenTelemetry Collector receivers have maintenance gaps**: Components marked ⚠️ are **unmaintained**—no active codeowners; may not receive updates or bug fixes. Verify maintenance status before relying on a receiver for production telemetry.
 
 
+
+## 📈 Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-App-Marketplace&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Observability App Marketplace**! 🙏 If you find this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new marketplaces or open-source tools
+- 📢 **Sharing** it with your team and community
+- ☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
 ---
 
